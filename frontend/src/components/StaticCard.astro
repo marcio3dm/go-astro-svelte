@@ -1,0 +1,26 @@
+---
+const javascript = ''
+
+---
+
+<div class="bg-gray-800 border border-gray-700 rounded-lg p-6 shadow-lg text-gray-300">
+  <h3 class="text-xl font-bold text-white mb-3">Estático (Renderizado no Servidor/Build)</h3>
+  <p class="mb-4 leading-relaxed">
+    Este é um <strong class="text-blue-400 font-medium">Componente Astro (`.astro`)</strong>. Ele foi renderizado 
+    pelo Go (servindo o arquivo estático) e não possui 
+    <code class="bg-gray-900 text-yellow-400 px-2 py-1 rounded-md text-sm">&lt;script&gt;</code> ou diretiva <code class="bg-gray-900 text-yellow-400 px-2 py-1 rounded-md text-sm">client:load</code>.
+  </p>
+  <p class="mb-0 leading-relaxed">
+    O Astro tratou isso como uma "Ilha Morta" — <strong class="text-blue-400 font-medium">0 KB de JavaScript</strong> foi enviado 
+    ao navegador para este card. Esta é a vantagem principal sobre um SPA 
+    tradicional (como Next.js) onde tudo seria parte de um grande bundle.
+  </p>
+
+  <!-- Demonstração de API (fetch no build/SSR, não no cliente) -->
+  <div class="bg-gray-900/50 border border-gray-700 p-4 rounded-md mt-4">
+    <h4 class="font-bold text-white">Demo de API Estática (opcional):</h4>
+    <p class="text-sm mb-0 mt-2">
+      <code class="bg-gray-900 text-yellow-400 px-2 py-1 rounded-md text-sm">/api/data</code> (chamado pelo Astro, não pelo cliente): <em class="text-green-400 not-italic">"Esta é uma API estática simples vinda do Go."</em>
+    </p>
+  </div>
+</div>

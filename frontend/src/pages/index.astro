@@ -1,0 +1,29 @@
+---
+// Importa o layout
+import Layout from '../layouts/Layout.astro';
+// Importa o primeiro componente (estático)
+import StaticCard from '../components/StaticCard.astro';
+// IMPORTA A ILHA 1
+import LiveStatus from '../components/LiveStatus.svelte';
+// IMPORTA A ILHA 2
+import LargeList from '../components/LargeList.svelte';
+---
+
+<Layout title="Demo Go + Astro + Svelte">
+  <!-- ... existing code ...
+    <p class="text-xl text-gray-400 max-w-2xl mx-auto">
+      Provando a "Arquitetura de Ilhas" com um Monolítico Go (SSG/Estático) vs. Next.js (SSR).
+    </p>
+  </header>
+
+  <!-- 
+    Grade de Layout (desktop com 2 colunas, mobile com 1)
+  -->
+  <div class="flex flex-col gap-8">
+    
+	<StaticCard />
+	<LiveStatus client:load />
+	<LargeList client:load />
+
+  </div>
+</Layout>
